@@ -1,5 +1,8 @@
 Sri Durga S | Developer Portfolio
 
+live portfolio link:
+https://sridurga-fnqmipsw.manus.space
+
 Welcome to my personal developer portfolio! This repository showcases my technical skills, projects, certifications and professional journey as an Electronics and Communication Engineering undergraduate.
 
 About Me
@@ -38,6 +41,5 @@ Resume
 
 "View My Resume" (https://docs.google.com/document/d/1zcwAPz1QbBQaqAev-FwwT0uwQ36GlWBjlWClomaSrWQ/edit?usp=drivesdk)
 
----
 
 Thank you for visiting my portfolio!
